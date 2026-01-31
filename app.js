@@ -7,7 +7,11 @@ const PORT = 3000;
 app.use(express.json());
 
 // In-memory tasks storage
-let tasks = [];
+let tasks = [
+    {id: "1", title: "study node.js", description: "Complete node.js", status: "pending"},
+    {id: "2", title: "write blog", description: "Write a blog about express", status: "pending"},
+    {id: "3", title: "read book", description: "Read 'Clean Code'", status: "completed"},
+];
 
 // Home route
 app.get("/", (req, res) => {
